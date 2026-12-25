@@ -1,0 +1,27 @@
+{
+  "name": "श्री शिशु सुधार माध्यमिक विद्यालय",
+  "short_name": "शिशु सुधार मा.वि.",
+  "description": "श्री शिशु सुधार माध्यमिक विद्यालय, पूर्वीचौकी–६, गाँजरी, डोटीको आधिकारिक मोबाइल वेब एप (सूचना, गृहकार्य, तालिका, हाजिरी, नतिजा र भर्ना)।",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2254",
+  "theme_color": "#0f2d6b",
+  "lang": "ne",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
