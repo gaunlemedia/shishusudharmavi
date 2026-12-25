@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>श्री शिशु सुधार माध्यमिक विद्यालय | गाँजरी, डोटी — मोबाइल एप</title>
+  <meta name="description" content="श्री शिशु सुधार माध्यमिक विद्यालय, पूर्वीचौकी गाउँपालिका–६, गाँजरी, डोटी (स्थापना: वि.सं. २०१७) को मोबाइल वेब एप — सूचना बोर्ड, गृहकार्य, कक्षा तालिका, हाजिरी, नतिजा जाँच, अनलाइन भर्ना र सम्पर्क।" />
+  <meta name="theme-color" content="#0f2d6b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="शिशु सुधार मा.वि." />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/favicon-64.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Desktop Sidebar Navigation & Role Switcher -->
+    <aside class="sidebar" aria-label="मुख्य मेनु">
+      <div class="sidebar-brand">
+        <img src="./assets/icon-192.png" alt="श्री शिशु सुधार मा.वि. लोगो" class="brand-logo" />
+        <div class="brand-meta">
+          <div class="brand-name">श्री शिशु सुधार मा.वि.</div>
+          <div class="brand-sub">गाँजरी, डोटी • स्था. २०१७</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="एप खण्डहरू"></nav>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">भूमिका (Mode)</div>
+        <div class="role-stack" id="sidebar-roles"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button type="button" class="install-btn hidden" id="desktop-install-btn">
+          <span>📲 मोबाइल / पीसीमा इन्स्टल</span>
+        </button>
+        <div class="sidebar-actions">
+          <button type="button" class="ghost-btn" id="theme-toggle-desktop" aria-label="थिम बदल्नुहोस्">🌓 थिम</button>
+          <button type="button" class="ghost-btn" id="data-tools-btn">⚙️ डेटा</button>
+        </div>
+        <div class="status-pill" id="connection-status-desktop">
+          <span class="dot dot-online"></span>
+          <span>अनलाइन • अफलाइन तयार</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Primary App Viewport -->
+    <div class="app-viewport">
+      <!-- Top App Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="topbar-brand-btn" data-nav="home" aria-label="गृहपृष्ठ">
+            <img src="./assets/icon-192.png" alt="" class="topbar-logo" />
+            <div class="topbar-titles">
+              <h1 class="topbar-title">श्री शिशु सुधार मा.वि.</h1>
+              <p class="topbar-subtitle" id="topbar-subtitle">गाँजरी, डोटी • विद्यार्थी / अभिभावक</p>
+            </div>
+          </button>
+        </div>
+
+        <div class="topbar-right">
+          <button type="button" class="icon-btn mobile-only" id="mobile-install-btn" hidden aria-label="एप इन्स्टल गर्नुहोस्" title="एप इन्स्टल">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+          </button>
+          <button type="button" class="icon-btn mobile-only" id="theme-toggle-mobile" aria-label="थिम बदल्नुहोस्" title="थिम">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3a6 6 0 009 9 9 9 0 11-9-9z"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="notif-btn" aria-label="नोटिफिकेसनहरू">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+            <span class="badge-dot" id="notif-badge">2</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Role Strip -->
+      <div class="mobile-role-bar" id="mobile-role-bar" aria-label="भूमिका छान्नुहोस्"></div>
+
+      <!-- Offline Banner (auto shown when offline) -->
+      <div class="offline-banner hidden" id="offline-banner" role="status">
+        <span>📡 तपाईं अहिले अफलाइन हुनुहुन्छ — सेभ गरिएको सामग्री हेर्न मिल्छ।</span>
+      </div>
+
+      <!-- Dynamic Route Content -->
+      <main class="main-content" id="main-content" tabindex="-1"></main>
+
+      <!-- Mobile Bottom Navigation Bar -->
+      <nav class="bottom-nav" id="bottom-nav" aria-label="तलको मेनु"></nav>
+    </div>
+  </div>
+
+  <!-- Accessible Modal Sheet -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-sheet" id="modal-sheet"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite">
+    <span class="toast-icon">✓</span>
+    <span id="toast-message"></span>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
